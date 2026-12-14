@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header with navbar -->
+  <header id="home" class="header">
+    <h1 class="logo">Tommie's Portfolio</h1>
+    <nav class="navbar">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- About section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="text">Hi! I'm Tommie, a web developer who enjoys building simple and useful websites.</p>
+      <video class="video" controls width="400">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Work section -->
+    <section id="work" class="section">
+      <h2 class="section-title">My Work</h2>
+      <div class="projects">
+        <article class="card">
+          <h3 class="card-title">Project 1: Tribute Page</h3>
+          <p class="text">A simple tribute page built with HTML.</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Project 2: Landing Page</h3>
+          <p class="text">A product landing page built with HTML and CSS.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Resume section -->
+    <section id="resume" class="section">
+      <h2 class="section-title">Resume</h2>
+      <h3 class="sub-title">Skills</h3>
+      <ul class="skills">
+        <li class="skill">HTML</li>
+        <li class="skill">CSS</li>
+        <li class="skill">JavaScript</li>
+      </ul>
+      <h3 class="sub-title">Education</h3>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>School</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025</td>
+            <td>Online Bootcamp</td>
+            <td>Full Stack Web Development</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>University</td>
+            <td>Computer Science</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact section with form -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form">
+        <label class="form-label" for="name">Name:</label>
+        <input class="form-input" type="text" id="name" name="name" required>
+
+        <label class="form-label" for="email">Email:</label>
+        <input class="form-input" type="email" id="email" name="email" required>
+
+        <label class="form-label" for="message">Message:</label>
+        <textarea class="form-input" id="message" name="message" rows="5"></textarea>
+
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Tommie. All rights reserved.</p>
+    <p><a class="footer-link" href="#home">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
